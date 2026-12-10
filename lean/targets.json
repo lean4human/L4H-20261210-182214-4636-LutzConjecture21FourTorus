@@ -24,6 +24,30 @@
           "value": "该猜想询问四维环面的单纯三角剖分最少是否需要 31 个顶点。"
         }
       },
+      "review": {
+        "boundary_cases": "The normalization to sum one makes the empty realization case vacuous. For a qualifying complex the bound includes n = 31, and a qualifying n ≤ 30 would refute it.",
+        "correspondence": {
+          "conclusion": "Every qualifying face family has at least thirty-one actual vertices, expressed as 31 ≤ n. The construction recorded in Section 4 realizes the proposed minimum.",
+          "correspondence": "Finite vertex sets can be reindexed by Fin n. This preserves faces and induces a homeomorphism of the barycentric realizations, preserving both the hypothesis and the vertex count.",
+          "definitions": "Finite sets of finite subsets of Fin n represent faces. Singletons account for the actual vertices. The normalized barycentric subtype gives the geometric realization. The complex unit circle taken in a product indexed by Fin 4 gives the four-torus.",
+          "hypotheses": "The face family contains each singleton and is downward closed, and its geometric realization admits a homeomorphism to the four-torus.",
+          "reviewer": "site-review-GcpEcLfcpEU3jbdSEdkZNJzN9bO_94ymNn_t1pFYcfc",
+          "scope": "This is the dimension-four case of Lutz's Conjecture 21. The known construction supplies attainability. Theorem A answers dimension three and Conjecture 4.1 formulates a further lower bound for complexes with the full cohomology ring of a torus.",
+          "source_statement": "Lee, Lim, and Nevo restate Lutz's Conjecture 21 in Section 4, first paragraph, as the vertex minimality of the Kühnel–Lassmann triangulation with 2^(d+1)−1 vertices. In dimension four this gives the thirty-one-vertex lower bound recorded in the frozen README."
+        },
+        "dependencies": "The target imports Mathlib for the finite-set, arithmetic, metric, and topology definitions. The fixed paper restatement supplies the mathematical context and the known example. Server elaboration remains the separate admission check.",
+        "domains": "The target quantifies n in the natural numbers and finite face sets on Fin n. Real coordinates with the finite product topology model both face simplexes and the ambient realization.",
+        "evidence": {
+          "audit_sha256": "7c2c5a56e521311b79daa3f4fc47cc3da0d0ce3fc16f21d787b4f20cad46354b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ecf0982f7715a7c0846f60b247b2fd1092e2e13302a823c2c6b27ead5799ef53"
+        },
+        "nonvacuity": "The Kühnel–Lassmann construction cited in Section 4 supplies a finite four-torus triangulation on thirty-one vertices, giving an instance of both Lean premises after relabelling.",
+        "preparer": "site-publication-969b896e03b5673c1d9f3db4457be104706d5b1b",
+        "reviewer": "site-review-GcpEcLfcpEU3jbdSEdkZNJzN9bO_94ymNn_t1pFYcfc",
+        "source_sha256": "36274a347f2ac065029875ed9adf0ca92966cf030c51f9d50b71cb56e0561a4c",
+        "target_digest": "88ee68699cdd87076bec683fa4572479e02213f8456eed9095845ee596634a96"
+      },
       "source": {
         "authors": [
           "Frank Hagen Lutz"
@@ -34,7 +58,7 @@
         "revision": "969b896e03b5673c1d9f3db4457be104706d5b1b",
         "sha256": "36274a347f2ac065029875ed9adf0ca92966cf030c51f9d50b71cb56e0561a4c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "88ee68699cdd87076bec683fa4572479e02213f8456eed9095845ee596634a96"
     }
   }
