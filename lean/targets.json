@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-182214-4636-LutzConjecture21FourTorus",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Prove that every finite abstract simplicial complex \\(K\\) whose geometric realization \\(|K|\\) is homeomorphic to the four-torus \\(T^4=(S^1)^4\\) has at least \\(31\\) vertices.",
+          "title": "The 31-vertex lower bound for triangulations of the four-torus",
+          "value": "The conjecture asks whether 31 is the minimum number of vertices in a simplicial triangulation of the four-torus."
+        },
+        "zh": {
+          "statement": "设 \\(K\\) 是有限抽象单纯复形，且其几何实现 \\(|K|\\) 与四维环面 \\(T^4=(S^1)^4\\) 同胚。证明 \\(K\\) 至少有 \\(31\\) 个顶点。",
+          "title": "四维环面三角剖分的 31 顶点下界",
+          "value": "该猜想询问四维环面的单纯三角剖分最少是否需要 31 个顶点。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Frank Hagen Lutz"
+        ],
+        "locator": "Lutz (2005), Conjecture 21, dimension four. Lee–Lim–Nevo, arXiv:2611.15358v1, §4, first paragraph.",
+        "path": "README.md",
+        "prior_credit": "Kühnel and Lassmann construct a 31-vertex triangulation of the four-torus, as recorded by Lee, Lim, and Nevo in §4. The fixed Trureturing archive gives the lower bound of 23 vertices for finite complexes with a nonzero rational cup product of four degree-one classes. The product of the four circle generators is nonzero in the rational cohomology of the four-torus, so this bound applies here. The exact minimum is open in the fixed record.",
+        "revision": "969b896e03b5673c1d9f3db4457be104706d5b1b",
+        "sha256": "36274a347f2ac065029875ed9adf0ca92966cf030c51f9d50b71cb56e0561a4c"
+      },
+      "state": "preparing",
+      "target_digest": "88ee68699cdd87076bec683fa4572479e02213f8456eed9095845ee596634a96"
+    }
+  }
 }
