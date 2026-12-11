@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The n = 0 case has empty realization because the sum of its coordinates is zero. With n positive, any singleton and downward closure force the empty face.",
+      "clause": "finite-complex",
+      "conclusion": "Each complex in this domain whose realization is homeomorphic to the four-torus must have at least thirty-one vertices.",
+      "definitions": "Each face is a finite set of labels. The complex predicate requires all singletons and closure under taking subsets, giving the faces of an abstract simplicial complex on exactly those labels.",
+      "dependencies": "The encoding uses Mathlib finite sets and the natural numbers. Transport along a relabelling preserves the finite face structure and its realization.",
+      "hypotheses": "The finite set of faces and its closure present an arbitrary finite abstract simplicial complex. The following premise supplies the required topological type.",
+      "nonvacuity": "The Kühnel–Lassmann construction in Section 4 gives a finite triangulation for n = 31. Its vertex set can be relabelled to satisfy this predicate.",
+      "quantifiers": "The target ranges over each natural number n and every finite family of faces on Fin n. A bijection from any finite vertex set to Fin n transports all faces.",
+      "scope_and_credit": "The universal domain is the dimension-four triangulation case of Lutz's Conjecture 21, attributed to Lutz in reference [18] of Lee, Lim, and Nevo.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An unused ambient label would fail the singleton test. The empty label set gives zero vertices, and it cannot satisfy the torus homeomorphism premise.",
+      "clause": "actual-vertices",
+      "conclusion": "The number n in the inequality 31 ≤ n therefore counts the actual elements of V(K), as specified in the frozen assumptions.",
+      "definitions": "Downward closure makes occurrence in a face equivalent to occurrence as a singleton face. The singleton requirement makes the number of actual vertices equal to n.",
+      "dependencies": "The correspondence uses singleton membership, downward closure, and the cardinality of Fin n. Relabelling leaves the number of faces of each size unchanged.",
+      "hypotheses": "The face family satisfies the abstract-complex predicate. All its singletons contribute to the count, including isolated vertices when a face family has them.",
+      "nonvacuity": "Any finite triangulation can be relabelled using precisely its occurring vertices. In particular the known thirty-one-vertex construction provides such a family.",
+      "quantifiers": "Every label in Fin n is required to appear as a singleton face. Conversely, every vertex of every face is already a label in Fin n.",
+      "scope_and_credit": "The count is the vertex count in Lutz's minimality question. The complete one-skeleton mentioned by Lee, Lim, and Nevo describes the Kühnel–Lassmann example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero coordinates inside a witness face give its lower-dimensional subfaces. The empty face contributes no point because the sum would be zero.",
+      "clause": "standard-realization",
+      "conclusion": "The barycentric subtype is the realization used as the domain of the hypothesized homeomorphism. This gives the usual topological meaning of |K|.",
+      "definitions": "A face contributes its standard simplex of nonnegative barycentric coordinates with sum one. The union of these simplices is a subspace of the finite product of real lines.",
+      "dependencies": "Mathlib supplies the real topology, finite sums, product topology, and subtype topology used by this definition. The proof assumes the standard geometric realization convention.",
+      "hypotheses": "The same face family as in the complex premise supplies the allowed witnesses. The subtype carries the induced topology of the coordinate space.",
+      "nonvacuity": "Every singleton face gives its unit-coordinate point. For the known triangulation, the whole barycentric realization models the four-torus.",
+      "quantifiers": "For each point there must be a face containing its support. The point has a real coordinate at every label, and all coordinates outside the witness face are zero.",
+      "scope_and_credit": "The realization is the standard construction underlying the simplicial triangulations discussed by Lutz and by Lee, Lim, and Nevo in Section 4.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The torus is nonempty, containing the point with every circle coordinate equal to one. An empty realization therefore cannot meet the premise.",
+      "clause": "four-torus-homeomorphism",
+      "conclusion": "A witness to the homeomorphism enables the vertex lower bound for that face family. The homeomorphism relates the same realization and torus as in the frozen sentence.",
+      "definitions": "The radius-one metric sphere about zero in the complex plane is S¹. The function type from Fin 4 into that subtype carries the finite product topology.",
+      "dependencies": "The definitions use Mathlib's complex metric sphere, subtype and finite product topologies, and Homeomorph notation. Nonempty expresses existence of such an equivalence.",
+      "hypotheses": "The premise supplies a continuous bijection with continuous inverse between the full geometric realization and that product of circles.",
+      "nonvacuity": "The Section 4 construction in dimension four yields a realization homeomorphic to this product, so there are complexes to which the implication applies.",
+      "quantifiers": "For each candidate family of faces the target asks for existence of a homeomorphism as a premise. Fin 4 indexes exactly four circle factors.",
+      "scope_and_credit": "This is the topology premise in the dimension-four case of Lutz's Conjecture 21. Lee, Lim, and Nevo separately propose the full cohomology ring premise in Conjecture 4.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Thirty vertices violate the inequality, and thirty-one vertices satisfy it. The latter count is attained by the triangulation recorded in Section 4.",
+      "clause": "inclusive-lower-bound",
+      "conclusion": "The inequality is inclusive, allowing equality at thirty-one. The known construction attains thirty-one, so the universal bound suffices to establish vertex minimality.",
+      "definitions": "The natural-number inequality uses the cardinality n of the actual finite vertex set. The constant comes from specializing the construction count 2^(d+1)−1 at d = 4.",
+      "dependencies": "The Lean conclusion is a natural-number comparison. The source's known upper bound identifies the mathematical meaning of the full minimality claim.",
+      "hypotheses": "The lower bound follows under the finite complex predicate and the topological homeomorphism premise together. All qualifying complexes are in scope.",
+      "nonvacuity": "The known thirty-one-vertex Kühnel–Lassmann triangulation realizes the equality case and establishes attainability outside the frozen implication.",
+      "quantifiers": "The conclusion holds for every n and every face family satisfying both premises. A disproof would provide a qualifying realization with n smaller than thirty-one.",
+      "scope_and_credit": "The bound is the d = 4 case attributed to Lutz. Kühnel and Lassmann supplied the construction, and the fixed Trureturing archive records a partial lower bound of twenty-three.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ecf0982f7715a7c0846f60b247b2fd1092e2e13302a823c2c6b27ead5799ef53",
+  "repository": "lean4human/L4H-20261210-182214-4636-LutzConjecture21FourTorus",
+  "reviewer_operation": "site-review-GcpEcLfcpEU3jbdSEdkZNJzN9bO_94ymNn_t1pFYcfc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen README's original statement and assumptions give the entire quantified obligation. It covers a finite abstract simplicial complex, its standard realization, a homeomorphism to the product of four circles, and an inclusive lower bound on its actual vertices. The five clauses link these conditions and the conclusion to the exact Target.lean text. Lee, Lim, and Nevo's Section 4 records both the dimension-dependent construction and Lutz's minimality conjecture. The construction establishes attainability at thirty-one, which is why the remaining statement is a lower bound. The complete one-skeleton is recorded as a property of the construction. Theorem A, the uniqueness question, and Conjecture 4.1 have their own scopes.",
+  "source_digest": "36274a347f2ac065029875ed9adf0ca92966cf030c51f9d50b71cb56e0561a4c",
+  "target_id": "proposition"
+}
